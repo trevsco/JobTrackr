@@ -241,7 +241,6 @@ During development, **Code0** (`frigga.code0` VS Code extension) was used as an 
 
 ## 9. Specific Development Tasks Completed with Code0
 
-*(Verify and customize these entries in VS Code with Code0 before submitting so they reflect your exact hands-on usage and verification steps.)*
 
 1. **PostgreSQL-to-MongoDB Migration & Schema Design**
    - **How Code0 helped:** Assisted in mapping relational SQL tables (`users`, `companies`, `applications`, `notes`, `resumes`) to Mongoose schemas with references, indexes, and `toJSON` / `toApiResponse` transforms.

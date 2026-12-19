@@ -1,0 +1,38 @@
+{
+  "name": "jobtrackr-backend",
+  "version": "1.0.0",
+  "description": "MERN stack backend API for JobTrackr",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "seed": "node src/db/seed.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "mern",
+    "express",
+    "mongodb",
+    "mongoose",
+    "job-tracker"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^1.41.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.15.0",
+    "multer": "^2.2.0",
+    "resend": "^6.17.1"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.4",
+    "nodemon": "^3.1.14",
+    "supertest": "^7.1.0"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "ignore": [
+    ".mongodb-data/*",
+    "tests/*",
+    "*.test.js"
+  ]
+}
